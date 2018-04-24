@@ -4,6 +4,7 @@ Im Folgenden wird die Architektur der BookNBlock Anwendung näher beschrieben. B
 
 ## Client Architektur
 ![Client Architektur](https://user-images.githubusercontent.com/11573214/39212237-67bd03e2-480e-11e8-9967-f7c6bee279bd.jpg)
+
 Zur besseren Übersicht und um verschiednene Bereiche der Anwendung parallel entwickeln zu können, wird der Client in drei verschiedene Layer unterteilt. 
 
 ### Userinterface Layer 
