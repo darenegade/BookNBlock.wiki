@@ -6,6 +6,13 @@ Smart Contracts werden verwendet, um Geld, Eigentum, Aktien oder etwas von Wert 
 
 Smart Contracts sind spezielle Accounts in der Ethereum Blockchain. Sie enthalten Funktionen und können mit anderen Verträgen interagieren, Entscheidungen treffen, Daten speichern und Ehter an andere senden. Verträge werden von ihren Ersteller definiert, aber ihre Ausführung und damit auch die von ihnen angebotenen Methoden werden vom Ethereum-Netzwerk selbst ausgeführt. Solange das das gesamte Netzwerk exisitiert, exisitieren auch die Verträge. Diese können allerdings auch so programmiert sein, dass sie sich selbst zerstören. 
 
+## Smart Contracts mit Solidity
+
+Ein Vertrag im Sinne von Solidity ist eine Sammlung von Code (die Funktionen) und Daten (der aktuelle Zustand) die sich auf einer bestimmten Adresse in der Ethereum Blockchain befinden.
+
+// TODO add some describtion here 
+
+
 ## Wie funktioniert ein Smart Contract
 
 Wenn ein Smart Contract im Ethereum-Netzwerk bereitgestellt wurde, kann jeder die Funktionen des Smart-Vertrags aufrufen. Die Funktion kann Sicherheitsmerkmale haben, die Leute davon abhalten, sie zu benutzen.
