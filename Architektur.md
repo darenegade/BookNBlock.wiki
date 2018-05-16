@@ -24,3 +24,5 @@ Die Interaktion mit der Ethereum Blockchain wird mittels **Web3** realisiert. De
 
 ## Architektur Tür 
 ![Tür Architektur](https://user-images.githubusercontent.com/11573214/39212327-b7d4ecbe-480e-11e8-8fea-19c957350c2c.jpg)
+
+Die Details zu [OpenDoor Message](https://github.com/darenegade/BookNBlock/wiki/How-to-open-the-door) sind hier gelistet.
