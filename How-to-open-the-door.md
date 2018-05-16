@@ -1,5 +1,5 @@
 ## UPDATE:
-Ich habe einen MQTT Broker in der GoogleCloud installiert, er ist **(noch nicht)** über `` erreichbar. Wenn noch mehr Anwendung in der Cloud gehostet werden sollen einfach mir (Max) schreiben.
+Ich habe einen MQTT Broker in der GoogleCloud installiert, er ist **(noch nicht)** über `104.196.103.14:????` erreichbar. Wenn noch mehr Anwendung in der Cloud gehostet werden sollen einfach mir (Max) schreiben.
 
 # Einführung
 
@@ -24,7 +24,7 @@ Die Nachricht wird über Whisper geschickt.
 # 2. Hyperledger:
 Die Nachricht wird über MQTT verschickt. Dazu sind folgenden Information notwendig:
 
-IP des MQTT Brokers: ``
+IP des MQTT Brokers: `104.196.103.14:????`
 
 ```
 Adresse: URL des MQTT Brokers
