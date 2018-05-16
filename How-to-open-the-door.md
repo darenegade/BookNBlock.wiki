@@ -1,5 +1,5 @@
 ## UPDATE:
-Ich habe einen MQTT Broker in der GoogleCloud installiert, er ist über `` erreichbar. Wenn noch mehr Anwendung in der Cloud gehostet werden sollen einfach mir (Max) schreiben.
+Ich habe einen MQTT Broker in der GoogleCloud installiert, er ist **(noch nicht)** über `` erreichbar. Wenn noch mehr Anwendung in der Cloud gehostet werden sollen einfach mir (Max) schreiben.
 
 # Einführung
 
