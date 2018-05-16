@@ -1,5 +1,14 @@
-## UPDATE:
-Ich habe einen MQTT Broker in der GoogleCloud installiert, er ist **(noch nicht)** über `104.196.103.14:????` erreichbar. Wenn noch mehr Anwendung in der Cloud gehostet werden sollen einfach mir (Max) schreiben.
+### UPDATE:
+Ich habe einen MQTT Broker in der GoogleCloud installiert, er ist **(noch nicht)** über `104.196.103.14:1883` erreichbar. Wenn noch mehr Anwendung in der Cloud gehostet werden sollen einfach mir (Max) schreiben.
+
+Für Linux Systeme ihr könnt euch mit `apt-get install mosquitto-clients` einen Client installieren um zu testen und debuggen.
+
+Subscribe:
+`mosquitto_sub -h 104.196.103.14 -t test`
+
+Publish: 
+`mosquitto_pub -h 104.196.103.14 -t test  -m "Hello World"`
+
 
 # Einführung
 
@@ -24,11 +33,20 @@ Die Nachricht wird über Whisper geschickt.
 # 2. Hyperledger:
 Die Nachricht wird über MQTT verschickt. Dazu sind folgenden Information notwendig:
 
-IP des MQTT Brokers: `104.196.103.14:????`
+IP des MQTT Brokers: `104.196.103.14:1883`
+Für Linux Systeme ihr könnt euch mit `apt-get install mosquitto-clients` einen Client installieren um zu testen und debuggen.
+
+Subscribe:
+`mosquitto_sub -h 104.196.103.14 -t test`
+
+Publish: 
+`mosquitto_pub -h 104.196.103.14 -t test  -m "Hello World"`
+
+## Die Nachricht
 
 ```
 Adresse: URL des MQTT Brokers
-Topic
+Topic: 'door'
 ``` 
 `renterID`: hier der PublicKey des Mieters, sprich identisch mit `renterPK`.
 
