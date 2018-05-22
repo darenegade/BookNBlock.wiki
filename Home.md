@@ -6,4 +6,6 @@ Here you can find all the research we invested to build a community marketplace 
 ***
 - [Architektur](https://github.com/darenegade/BookNBlock/wiki/Architektur)
 - [Smart Contracts](https://github.com/darenegade/BookNBlock/wiki/Smart-Contract)
+  - [Solidity](https://github.com/darenegade/BookNBlock/wiki/Solidity-Smart-Contract)
+  - [Hyperledger](https://github.com/darenegade/BookNBlock/wiki/Hyperledger-Smart-Contract)
 - [OpenDoor Message](https://github.com/darenegade/BookNBlock/wiki/OpenDoor-Message:-How-to-open-the-door)
