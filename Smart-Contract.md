@@ -16,5 +16,4 @@ Der einzige Unterschied besteht darin, dass alle Informationen über den Aufruf 
 
 # Schnittstellen Smart Contract - BookNBlock
 
-// TODO 
-
+Siehe : [Diskussion Schnittstelle](https://github.com/darenegade/BookNBlock/issues/31)
