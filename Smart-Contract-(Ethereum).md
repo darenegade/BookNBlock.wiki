@@ -20,8 +20,9 @@ Wenn ein Smart Contract im Ethereum-Netzwerk bereitgestellt wurde, kann jeder di
 Der Aufruf einer Funktion auf einem intelligenten Vertrag ähnelt in vielerlei Hinsicht der "normalen" Programmierung.
 Der einzige Unterschied besteht darin, dass alle Informationen über den Aufruf in eine Transaktion eingeben werden, dann muss diese unterschreiben werden und wird an das Netzwerk gesendet, um sie auszuführen.
 
+# Schnittstellen Smart Contract (Hyperledger & Ethereum)
 
-
+// TODO 
 
 # Einfach mal ausprobieren!
 
