@@ -7,7 +7,7 @@ Smart Contracts sind spezielle Accounts in der Ethereum Blockchain. Sie enthalte
 
 Ein Vertrag im Sinne von Solidity ist eine Sammlung von Code (die Funktionen) und Daten (der aktuelle Zustand) die sich auf einer bestimmten Adresse in der Ethereum Blockchain befinden.
 
-##Präsentation Testen mit Solidity:
+## Präsentation Testen mit Solidity:
 https://docs.google.com/presentation/d/10efXc5Gypk8jqxym_NPXqlUXw7P2uBjkfhAocQdZU6o/edit?usp=sharing
 
 ## Einfach mal ausprobieren!
