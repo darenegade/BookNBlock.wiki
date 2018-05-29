@@ -10,6 +10,17 @@ Ein Vertrag im Sinne von Solidity ist eine Sammlung von Code (die Funktionen) un
 ## Präsentation Testen mit Solidity:
 https://docs.google.com/presentation/d/10efXc5Gypk8jqxym_NPXqlUXw7P2uBjkfhAocQdZU6o/edit?usp=sharing
 
+## Schnittstellen
+1. `insertOffer(uint price, string ownerName, .....)` mit sämtlichen Parametern eines Angebotes aus dem Datenmodell
+2. `deleteOffer(uint offerID)`
+3. `rentAnOffer(uint checkIn, uint checkOut, .....)` mit sämtlichen Parametern einer Buchung aus dem  Datenmodell
+4. `getOfferIDs() return uint[]`
+5. `getFreeOfferIDs(uint256 from, uint256 to) return uint[]`
+6. `getOffer(uint offerID) return (uint price, string ownerName, .....)`
+7. `getBookingIDsForOffer(uint offerID) return uint`
+8. `getBooking(uint bookingID) return (uint checkIn, uint checkOut, .....)`
+9. `isAllowedAt(uint offerID, address renterID, uint256 time) return bool`
+
 ## Einfach mal ausprobieren!
 
 Zum Testen und ausprobieren habe ich eine private Ehtereum Blockchain benutzt ([Ganache](http://truffleframework.com/ganache/)) und das Framework Truffle (http://truffleframework.com/). Den Code findet ihr im Ordner _first-try-truffle_
