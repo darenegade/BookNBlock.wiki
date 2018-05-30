@@ -19,7 +19,7 @@ https://docs.google.com/presentation/d/10efXc5Gypk8jqxym_NPXqlUXw7P2uBjkfhAocQdZ
 6. `getOffer(uint offerID) return (uint price, string ownerName, .....)`
 7. `getBookingIDsForOffer(uint offerID) return uint`
 8. `getBooking(uint bookingID) return (uint checkIn, uint checkOut, .....)`
-9. `isAllowedAt(uint offerID, address renterID, uint256 time) return bool`
+9. `isAllowedAt(uint bookingID, address renterID, uint256 time) return bool`
 
 ## Einfach mal ausprobieren!
 
