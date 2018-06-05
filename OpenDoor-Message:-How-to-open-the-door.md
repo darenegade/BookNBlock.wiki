@@ -30,8 +30,6 @@ Die Nachricht schaut in der Grundstruktur wie folgende aus:
 # 1. Ethereium:
 Die Nachricht wird über Whisper geschickt. 
 
-`renterID`: Entspricht der WalletID
-
 # 2. Hyperledger:
 Die Nachricht wird über MQTT verschickt. Dazu sind folgenden Information notwendig:
 
