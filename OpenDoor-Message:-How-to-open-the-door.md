@@ -22,9 +22,8 @@ Die Nachricht schaut in der Grundstruktur wie folgende aus:
 ```
 {
   "doorID": "Die ID der Tür",
-  "renterPK": "PublicKey des Mieters (der die Nachricht verschickt)"
   "timestamp": "UNIX in ms",
-  "renterID": "ID des Mieters (der die Nachricht verschickt)",
+  "renterPK": "PublicKey des Mieters (der die Nachricht verschickt)"
 }
 ```
 
@@ -51,13 +50,11 @@ Publish:
 Adresse: URL des MQTT Brokers
 Topic: 'door'
 ``` 
-`renterID`: hier der PublicKey des Mieters, sprich identisch mit `renterPK`.
 
 Zusaätlich muss die Nachricht beim MQTT Protokoll, teilweise signiert werden. 
 ```
 {
-  "doorID": "Die ID der Tür",
-  "renterOID": "Pk des Mieters (der die Nachricht verschickt)"
+  "doorID": "Die ID der Tür",   # entspricht der offerID und diese ist eindeutig
   "timestamp": "UNIX in ms",                                     | dieser Teil ist Signiert mit dem PrivateKey des Mietsers
   "renterPK": "Der PublicKey Mieters (der die Nachricht verschickt)",   | die Werte werden hier mit ',' separiert
 }
