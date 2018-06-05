@@ -65,7 +65,6 @@ Die Signierte Nachricht schaut wie folgend aus:
 ```
 {
   "doorID": "Die ID der Tür",
-  "renterID": "ID des Mieters (der die Nachricht verschickt)"
   "payload": Signierter Hash mit 'timestamp' und 'renterID' und Komma separiert
 }
 ```
