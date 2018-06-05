@@ -57,9 +57,9 @@ Zusaätlich muss die Nachricht beim MQTT Protokoll, teilweise signiert werden.
 ```
 {
   "doorID": "Die ID der Tür",
-  "renterPK": "Pk des Mieters (der die Nachricht verschickt)"
+  "renterOID": "Pk des Mieters (der die Nachricht verschickt)"
   "timestamp": "UNIX in ms",                                     | dieser Teil ist Signiert mit dem PrivateKey des Mietsers
-  "renterID": "ID des Mieters (der die Nachricht verschickt)",   | die Werte werden hier mit ',' separiert
+  "renterPK": "Der PublicKey Mieters (der die Nachricht verschickt)",   | die Werte werden hier mit ',' separiert
 }
 ```
 
@@ -68,7 +68,7 @@ Die Signierte Nachricht schaut wie folgend aus:
 ```
 {
   "doorID": "Die ID der Tür",
-  "renterPK": "Pk des Mieters (der die Nachricht verschickt)"
+  "renterID": "ID des Mieters (der die Nachricht verschickt)"
   "payload": Signierter Hash mit 'timestamp' und 'renterID' und Komma separiert
 }
 ```
