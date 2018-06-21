@@ -14,9 +14,9 @@
 * Vortrag im Team; Dauer ca. 10 Minuten pro Team-Mitglied
 * Umfang: Aspekte der Umsetzung/Vergleiche/andere Möglichkeiten/Probleme etc.
 * Spätestens bis Sonntag den **01.07.2018** Anna schicken (baut dann die Präsentation zusammen)
-* * schlichte weiße Folien
-* * Überschrift: _Calibri Light (Überschrift)_ Größe 44
-* * Text: _Calibri (Textkörper)_ Größe 28 -22 
+  * schlichte weiße Folien
+  * Überschrift: _Calibri Light (Überschrift)_ Größe 44
+  * Text: _Calibri (Textkörper)_ Größe 28 -22 
 
 
 # Testen aller Komponenten
