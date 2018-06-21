@@ -1,6 +1,6 @@
 # Offene Punkte
 
-* Whisper:		Datentypen und Interfaces abgleichen
+* Whisper:              Datentypen und Interfaces abgleichen
 * Integration Tür:	Aktuell nur auf Konsole laufend / Alternativ Skript zum Türöffnen
 * UI:			Integration UI --> Whisper --> Compile
 * UI:			Button für Tür öffnen mit Validierung (nur am PC möglich)
