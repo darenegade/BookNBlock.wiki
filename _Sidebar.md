@@ -1,7 +1,7 @@
 - [Architektur](https://github.com/darenegade/BookNBlock/wiki/Architektur)
 - [Smart Contracts](https://github.com/darenegade/BookNBlock/wiki/Smart-Contract)
   - [Solidity](https://github.com/darenegade/BookNBlock/wiki/Solidity-Smart-Contract)
-  - [Hyperledger](https://github.com/darenegade/BookNBlock/wiki/Hyperledger-Smart-Contract)
+- [Hyperledger](https://github.com/darenegade/BookNBlock/wiki/Hyperledger-Smart-Contract)
 - [OpenDoor Message](https://github.com/darenegade/BookNBlock/wiki/OpenDoor-Message:-How-to-open-the-door)
 - [Noch zu bearbeitende Punkte](https://github.com/darenegade/BookNBlock/wiki/Noch-zu-bearbeitende-Punkte)
 - [Seminararbeit und Abschlusspräsentation](https://github.com/darenegade/BookNBlock/wiki/Seminararbeit-und-Abschlusspr%C3%A4sentation)
