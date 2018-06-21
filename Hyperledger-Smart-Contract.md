@@ -7,17 +7,16 @@ Vorbereitung
 Die Abhängigkeiten können zu starken Problemen führen und sollten deswegen befolgt werden.
 
 Für den ersten Start folgenden Befehl im Ordner Main-Hyperledger ausführen
-./bookandblockhyperledgerstartscript.sh build
+`./bookandblockhyperledgerstartscript.sh build`
 
 für weitere Befehle wie Beispielsweise starten, stoppen und zerstören der Blockchain siehe die Befehlstabelle aus der ReadMe
 
-Aktion	Befehl
-erstellen	build
-starten	start
-stopen	stop
-löschen	destroy
+* erstellen ->	build
+* starten ->	start
+* stopen ->	stop
+* löschen ->	destroy
 
-./bookandblockhyperledgerstartscript.sh [Befehl]
+`./bookandblockhyperledgerstartscript.sh [Befehl]`
 
 Die Befehle sind je nach Situation (Neustart, Stop etc.) entsprechend anzuwenden.
 
@@ -41,12 +40,12 @@ type offer struct {
 }
 
 Das ReadMe oder der Chaincode direkt verweisen auf mögliche Funtionen
-Bezeichnung 	Chaincode funktion
-Angebot anlegen 	insertOffer
-Angebot löschen 	delete
-Angebot über seine Id finden 	getOffer
-Angebote über Public Key suchen 	queryOffersByPk
-Anzeigen der Historie 	getHistoryForOffer
+* Bezeichnung ->	Chaincode funktion
+* Angebot anlegen -> 	insertOffer
+* Angebot löschen ->	delete
+* Angebot über seine Id finden -> 	getOffer
+* Angebote über Public Key suchen -> 	queryOffersByPk
+* Anzeigen der Historie -> 	getHistoryForOffer
 
 Die geteilte Nutzung des Hyperledger Projektes wurde hiermit ermöglicht. Die Installation und Konfiguration geschah entsprechend Installations- und Konfigurationsanleitung.
 Weitergehend wird das ReadMe verfügbar unter: https://github.com/darenegade/BookNBlock/tree/master/Hyperledger empfohlen, welches auch eine Sektion Troubleshooting enthält.
