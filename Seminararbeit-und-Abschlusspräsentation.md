@@ -13,7 +13,7 @@
 * Andere Gruppe: Dienstag 03.07.2018 ab 17 Uhr (freiwillige Teilnahme)
 * Vortrag im Team; Dauer ca. 10 Minuten pro Team-Mitglied
 * Umfang: Aspekte der Umsetzung/Vergleiche/andere Möglichkeiten/Probleme etc.
-* Spätestens bis Sonntag den 01.07.2018 in Google Slides einbauen
+* Spätestens bis Sonntag den **01.07.2018** in Google Slides einbauen
   (Anna prüft dann nochmal Rechtschreibung, Layout etc.)
   * schlichte weiße Folien
   * Überschrift: _Calibri Light (Überschrift)_ Größe 44
