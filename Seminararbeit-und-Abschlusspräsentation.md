@@ -16,7 +16,7 @@
 * Spätestens bis Sonntag den **01.07.2018** in Google Slides einbauen
   (Anna prüft dann nochmal Rechtschreibung, Layout etc.)
   * schlichte weiße Folien
-  * Text: Calibri Größe 18 -28
+  * Text: _Calibri_ Größe 18 -28
 
 
 
