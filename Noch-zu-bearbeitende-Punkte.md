@@ -8,8 +8,8 @@
 * Hyperledger:		Connector ist in Arbeit
 * Hyperledger:		Türzugriff über Server (Zugriff via VPN etc.)
 
-## ### Anmerkungen:
-* ## Buildmanagement: Rene und James?
+## Anmerkungen:
+* **Buildmanagement:** Rene und James?
 * Public und Private Key Verwaltung am PC (speichern im localStorage des Browsers)
 * 2 Devices für die Zugänge müssen vorhanden sein
   * PC
