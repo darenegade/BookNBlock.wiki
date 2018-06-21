@@ -16,8 +16,8 @@
 * Spätestens bis Sonntag den **01.07.2018** in Google Slides einbauen
   (Anna prüft dann nochmal Rechtschreibung, Layout etc.)
   * schlichte weiße Folien
-  * Überschrift: _Calibri Light (Überschrift)_ Größe 44
-  * Text: _Calibri (Textkörper)_ Größe 28 -22 
+  * Text: Calibri Größe 18 -28
+
 
 
 # Testen aller Komponenten
